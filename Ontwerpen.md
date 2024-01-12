@@ -18,7 +18,7 @@ Ik heb als eerste op Pinterest gezocht naar inspiratie voor hoe ik wil dat mijn 
 
 ## Kleuren 
 
-Voor de kleuren van de website ben ik gegaan voor mijn lievelingskleur. Dat is roze. Met [AI Color Palette Generator](https://aicolors.co) heb ik een roze kleur uitgekozen en het een beetje aangepast.
+Voor de kleuren van de website ben ik gegaan voor mijn lievelingskleur. Dat is roze. Met [AI Color Palette Generator](https://aicolors.co) heb ik een roze kleur uitgekozen en het een beetje aangepast. Ik maak meestal ook mijn kleurpallet met [Coolors](https://coolors.co).
 
 
 <img width="1239" alt="Screenshot 2024-01-12 at 13 02 07" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/0b291fd1-cb05-46ac-9ccd-2968d2c0bb20">
