@@ -12,4 +12,21 @@ Ik heb als eerste op Pinterest gezocht naar inspiratie voor hoe ik wil dat mijn 
 
 ## Moodboard
 
+Ik heb als eerste op Pinterest gezocht naar inspiratie voor hoe ik wil dat mijn website eruit gaat zien. Ik heb ervoor gekozen om voor een Bento UI te gaan, dat is een UI trend. Ik vond het wel een leuk idee en het is ook makkelijk om dit soort layouts responsive te maken, omdat je in een grid werkt. 
+
 ![moodboard](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/0ea8660c-72c9-4ba4-a656-46e090443bc2)
+
+## Kleuren 
+
+Voor de kleuren van de website ben ik gegaan voor mijn lievelingskleur. Dat is roze. Met [AI Color Palette Generator](https://aicolors.co) heb ik een roze kleur uitgekozen en het een beetje aangepast.
+
+
+<img width="1239" alt="Screenshot 2024-01-12 at 13 02 07" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/0b291fd1-cb05-46ac-9ccd-2968d2c0bb20">
+
+## Figma
+
+### Homepage Design
+
+![homepage](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/ce40e419-1a7d-4f05-9bbe-9bebf331805d)
+
+
