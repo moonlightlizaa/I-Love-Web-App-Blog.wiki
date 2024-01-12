@@ -50,6 +50,11 @@ Ik heb op Figma een design gemaakt voor mijn homepage. Hierin heb ik rekening ge
 
 ![homepage](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/ce40e419-1a7d-4f05-9bbe-9bebf331805d)
 
+Ik heb ook een mobile versie gemaakt, omdat ik graag mobile first wil beginnen.
+
+<img width="1250" alt="Screenshot 2024-01-12 at 14 22 55" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/510740e7-ed47-4bfa-9f56-c412e234f4b9">
+
+
 ### Grid
 
 Ik heb in Figma de grid optie aangezet, zodat ik tijdens het bouwen weet hoe ik mijn grid moet opstellen.
