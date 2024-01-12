@@ -36,12 +36,17 @@ Ik heb op Figma een design gemaakt voor mijn homepage.
 
 ### Homepage Design
 
-Ik heb in Figma 
-
 **Gebruikte fonts:**
 
 * Quincy CF
 * Montserrat
 
 ![homepage](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/ce40e419-1a7d-4f05-9bbe-9bebf331805d)
+
+### Grid
+
+Ik heb in Figma de grid optie aangezet, zodat ik tijdens het bouwen weet hoe ik mijn grid moet opstellen.
+
+<img width="1250" alt="Screenshot 2024-01-12 at 13 29 39" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/cc729419-1c79-4f45-9e4c-79dfc9b29d6f">
+
 
