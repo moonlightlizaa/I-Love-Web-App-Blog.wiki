@@ -6,9 +6,9 @@ Ik heb als eerste op Pinterest gezocht naar inspiratie voor hoe ik wil dat mijn 
 
 * Moodboard
 * Kleuren
+* Sitemap
 * Schetsen
 * Figma
-
 
 ## Moodboard
 
@@ -22,6 +22,13 @@ Voor de kleuren van de website ben ik gegaan voor mijn lievelingskleur. Dat is r
 
 
 <img width="1239" alt="Screenshot 2024-01-12 at 13 02 07" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/0b291fd1-cb05-46ac-9ccd-2968d2c0bb20">
+
+## Sitemap
+
+Ik heb ook een overzicht gemaakt van de pagina's die ik ga hebben op de site en wat voor sections ik op elke pagina ongeveer wil hebben. Dit maakt het voor mij makkelijker om de pagina's in te delen en weet ik precies wat ik ga bouwen.
+
+![Sitemap](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/bbeab5ca-26a2-4455-afe1-b20f326df77e)
+
 
 ## Schetsen
 
