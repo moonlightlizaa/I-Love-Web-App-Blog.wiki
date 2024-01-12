@@ -2,6 +2,6 @@
 
 ***
 
-[💗 - Ontwerpen](https://github.com/moonlightlizaa/i-love-web-app/wiki/Ontwerpen)
+[💗 - **Ontwerpen**](https://github.com/moonlightlizaa/i-love-web-app/wiki/Ontwerpen)
 
 ***
