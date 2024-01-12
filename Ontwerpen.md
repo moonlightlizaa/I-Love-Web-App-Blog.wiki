@@ -52,7 +52,8 @@ Ik heb op Figma een design gemaakt voor mijn homepage. Hierin heb ik rekening ge
 
 Ik heb ook een mobile versie gemaakt, omdat ik graag mobile first wil beginnen.
 
-<img width="1250" alt="Screenshot 2024-01-12 at 14 22 55" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/510740e7-ed47-4bfa-9f56-c412e234f4b9">
+<img width="1250" alt="Screenshot 2024-01-12 at 14 25 21" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/dc0f6d5c-ac94-4463-b1d8-56649ece2ede">
+
 
 
 ### Grid
