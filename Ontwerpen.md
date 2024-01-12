@@ -56,7 +56,7 @@ Ik heb ook een mobile versie gemaakt, omdat ik graag mobile first wil beginnen. 
 
 ### Grid
 
-Ik heb in Figma de grid optie aangezet, zodat ik tijdens het bouwen weet hoe ik mijn grid moet opstellen.
+Ik heb in Figma de grid optie aangezet, zodat ik tijdens het bouwen weet hoe ik mijn grid moet opstellen en waar ik alles ongeveer moet indelen. 
 
 <img width="1250" alt="Screenshot 2024-01-12 at 13 29 39" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/cc729419-1c79-4f45-9e4c-79dfc9b29d6f">
 
