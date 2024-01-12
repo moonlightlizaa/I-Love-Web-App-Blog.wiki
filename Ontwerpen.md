@@ -39,7 +39,7 @@ Ik heb als eerste een schets gemaakt van de homepage. Hier heb ik ook even bekek
 
 ## Figma
 
-Ik heb op Figma een design gemaakt voor mijn homepage.
+Ik heb op Figma een design gemaakt voor mijn homepage. Hierin heb ik rekening gehouden met de spacing en hiërarchie. Ik vind het altijd fijn om een design in Figma verder uit te werken, want meestal kan ik het direct nabouwen tijdens de bouwfase.
 
 ### Homepage Design
 
