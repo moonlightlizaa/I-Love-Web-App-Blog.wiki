@@ -23,10 +23,25 @@ Voor de kleuren van de website ben ik gegaan voor mijn lievelingskleur. Dat is r
 
 <img width="1239" alt="Screenshot 2024-01-12 at 13 02 07" src="https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/0b291fd1-cb05-46ac-9ccd-2968d2c0bb20">
 
+## Schetsen
+
+Ik heb als eerste een schets gemaakt van de homepage. Hier heb ik ook even bekeken hoe mijn grid eruit moet gaan zien. Ik ga het uiteindelijk ook even in Figma zetten zodat het later makkelijker is om in mijn code te zetten. 
+
+![IMG_4435](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/eb36d377-4d8e-437a-9ce7-3f9e23797b3c)
+
+
 ## Figma
+
+Ik heb op Figma een design gemaakt voor mijn homepage.
 
 ### Homepage Design
 
-![homepage](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/ce40e419-1a7d-4f05-9bbe-9bebf331805d)
+Ik heb in Figma 
 
+**Gebruikte fonts:**
+
+* Quincy CF
+* Montserrat
+
+![homepage](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/ce40e419-1a7d-4f05-9bbe-9bebf331805d)
 
