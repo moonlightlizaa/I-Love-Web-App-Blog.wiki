@@ -123,3 +123,4 @@ Op deze manier gebruik ik Prismic Slices om de website op te bouwen. Deze stappe
 * [What is Slicemachine?](https://prismic.io/docs/slice-machine)
 * [What is a slice?](https://prismic.io/docs/slice)
 * [Deze YouTube playlist](https://youtube.com/playlist?list=PLUVZjQltoA3wnaQudcqQ3qdZNZ6hyfyhH&si=bUh5yy1OPFfCzyfy)
+* [Documentatie Slices](https://prismic.io/docs/slice-machine#slices)
