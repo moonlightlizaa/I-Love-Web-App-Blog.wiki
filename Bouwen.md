@@ -116,4 +116,10 @@ Voor de styling heb ik precies mijn voorbeeld in Figma nagebouwd. Ik ben hiervoo
 
 ![bwslast-9](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/1fdc0b77-450b-4a99-9cf3-29d7af7ac6fd)
 
-Op deze manier gebruik ik Prismic Slices om de website op te bouwen. Deze stappen blijf ik elke keer gebruiken.
+### Belangrijke Bronnen
+
+Op deze manier gebruik ik Prismic Slices om de website op te bouwen. Deze stappen blijf ik elke keer gebruiken. Ik heb een groot deel hiervan zelf moeten uitzoeken met de volgende bronnen: 
+
+* [What is Slicemachine?](https://prismic.io/docs/slice-machine)
+* [What is a slice?](https://prismic.io/docs/slice)
+* [Deze YouTube playlist](https://youtube.com/playlist?list=PLUVZjQltoA3wnaQudcqQ3qdZNZ6hyfyhH&si=bUh5yy1OPFfCzyfy)
