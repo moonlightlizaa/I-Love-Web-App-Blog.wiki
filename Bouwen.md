@@ -62,3 +62,4 @@ Voor nu ben ik blij dat het uiteindelijk wel gelukt is. Misschien ga ik in de to
 
 Ik gebruik voor mijn website als headless CMS Prismic. Ik vind dit een makkelijke CMS om te gebruiken en heb een goede developer experience hiermee. Prismic werkt met Slices die je in Slicemachine kan opbouwen. Hieronder leg ik uit wat ik heb gedaan om mijn content voor de homepage in Prismic te maken als een slice. 
 
+Op de home page heb ik 
