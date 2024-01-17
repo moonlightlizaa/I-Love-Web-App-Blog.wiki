@@ -62,4 +62,25 @@ Voor nu ben ik blij dat het uiteindelijk wel gelukt is. Misschien ga ik in de to
 
 Ik gebruik voor mijn website als headless CMS Prismic. Ik vind dit een makkelijke CMS om te gebruiken en heb een goede developer experience hiermee. Prismic werkt met Slices die je in Slicemachine kan opbouwen. Hieronder leg ik uit wat ik heb gedaan om mijn content voor de homepage in Prismic te maken als een slice. 
 
-Op de home page heb ik 
+Op de home page heb ik mijn about me, portfolio en blog CTA sections (zie voorbeeld hieronder). Ze hebben precies dezelfde opmaak en content en hierdoor is het makkelijk om hier een slice van te maken en kan ik deze gewoon blijven gebruiken.
+
+![bwslast-4](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/8d626c39-76dc-4fa1-be60-2afd8da0e4c4)
+
+In de `localhost:9999` kan je Slicemachine opstarten. Hierin kan je page types, custom types en slices maken. Ik heb een nieuwe slice aangemaakt en het de naam "CtaBlock" gegeven. Daarna heb ik fields erin toegevoegd. Ik heb naar mijn Figma bestand gekeken om te kijken welke fields ik nodig heb. Het bestaat uit de volgende delen: 
+
+* Een titel
+* Tekst
+* Button met een link naar de bijbehorende pagina
+
+Hiervoor heb ik aan mijn slice de volgende fields toegevoegd:
+
+* Key Text: voor de titel
+* Rich Text: voor de tekst
+* Key Text: voor de button tekst
+* Link: voor de link naar de andere pagina
+
+Hieronder heb ik nog een screenshot om het duidelijker te maken. Ook heb ik een screenshot toegevoegd, zodat je later nog kan zien hoe de slice eruit ziet. 
+
+![bwslast-5](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/c886826e-b9db-4ed2-bc87-c545d046b015)
+
+
