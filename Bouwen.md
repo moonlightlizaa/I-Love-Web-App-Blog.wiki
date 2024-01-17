@@ -1,1 +1,57 @@
 # Bouwen
+
+Hier documenteer ik de belangrijkste delen van mijn bouwfase💗 
+
+**Inhoud:**
+
+* Sidebar Navigation: Issue & Oplossing
+
+
+***
+
+## Sidebar Navigation: Issue & Oplossing
+
+Voor mijn site heb ik een sidebar navigation. Ik heb deze gemaakt met hulp van een [tutorial](https://www.youtube.com/watch?v=aLjAyF0N-GE) op YouTube van Open Source Coding. Vervolgens had ik voor mijn layout een grid gemaakt, waarin de content van de website aan de rechterkant te zien is. Dit ging opzich heel makkelijk, omdat ik heel vaak met een grid werk.
+
+![bwslast-2](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/9b417927-de0d-45d6-a3a5-6379b81b10ce)
+
+
+Werken met een tutorial is soms handig, maar kan ook met problemen komen. Er is in deze video gebruik gemaakt van jQuery. Ik heb hier zelf helemaal geen ervaring mee. Dus ik liep tegen het volgende probleem aan:
+
+* Wanneer je de website opent, is de sidebar navigation open. Maar als ik de sidebar sluit, moet de content een beetje meer naar links gaan. Dit is in de tutorial niet behandeld, dus moet ik het zelf doen. 
+
+### Hoe heb ik het uiteindelijk opgelost?
+
+Ik heb als eerste meerdere bronnen opgezocht op Google om dit te doen. ([W3Schools](https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav_push), [StackOverflow](https://stackoverflow.com/questions/54904903/sidebar-push-content) en nog veel meer) Maar niets werkte. 
+
+Dus dan ga ik naar mijn _last resort_ ChatGPT. Dit gaat ook niet altijd direct in 1 keer goed. Daarom gebruik ik dit bijna nooit meteen. Het is eigenlijk net zoveel werk als zelf alle bronnen opzoeken, lezen en uitproberen. Na MEERDERE prompts was het eindelijk gelukt. 
+
+***Het belangrijkste waar ik altijd op let wanneer ik ChatGPT gebruik voor hulp, is dat ik wel begrijp wat er in de code gebeurd.**
+
+![bwslast-3](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/3c17e76c-5c7d-4244-96fe-74b490c273c3)
+
+**Breakdown:**
+
+1. Met het eerste deel van de code word er gekeken of de sidebar open of dicht is:
+
+` if ($(".sidebar").hasClass("active")) {`
+<br>
+`      $("body").css("grid-template-columns", "300px 1fr");`
+<br>
+`    } else {`
+<br>
+`      $("body").css("grid-template-columns", "300px 1fr");`
+
+2. Dit zorgt ervoor dat de grid template word aangepast gebaseerd op of de sidebar open of dicht is. Als het open is dan is de breedte 300px, als het gesloten is dan is het 130px
+
+`function toggleGrid() {`
+<br>
+`    var sidebarWidth = $(".sidebar").width();`
+<br>
+`    var newGridTemplate = sidebarWidth > 130 ? "130px 1fr" : "300px 1fr";`
+<br>
+`    $("body").css("grid-template-columns", newGridTemplate);`
+<br>
+`  }`
+
+
