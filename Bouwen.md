@@ -54,4 +54,6 @@ Dus dan ga ik naar mijn _last resort_ ChatGPT. Dit gaat ook niet altijd direct i
 <br>
 `  }`
 
+### Evaluatie
 
+Voor nu ben ik blij dat het uiteindelijk wel gelukt is. Misschien ga ik in de toekomst nog meer leren of jQuery zelf, omdat ik nu nogsteeds niet heel veel erover weet (behalve dat het een JavaScript Library is.) Waarschijnlijk kon het ook op een andere (en zelfs betere) manier. Maar voor nu is dit goed.
