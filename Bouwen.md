@@ -92,3 +92,28 @@ Hieronder heb ik een screenshot waarin je kan zien hoe ik mijn content heb ingev
 ![bwslast-6](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/719c4e74-b995-4cee-858b-45f40538fb88)
 ***Er is nu ook een live preview beschikbaar als je content aanpast via Prismic maar ik weet nog niet precies hoe het werkt.**
 
+### Slice in de code
+
+Als laatst moet de slice nog aangepast worden in de code, want als je naar de website gaat zie je een placeholder in plaats van de content die nu in Prismic staat. 
+
+Hiervoor ga je naar je code en open je de folder "Slices" in de lib folder. Vervolgens kan je in de `index.svelte` alles klaarzetten voor de slice. Dat ziet er zo uit:
+
+![bwslast-7](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/fa81fbc0-f7ec-416e-978d-3b604730abfc)
+
+Als je teruggaat naar de Slicemachine in `localhost:9999` en de slice opent kan je de code snippets bekijken. Deze kan je gelijk in de 
+`index.svelte` plakken. Daarna is de content wel gelijk te zien
+
+![bwslast-8](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/bf46b508-4e33-4e7a-aee2-b558d4407233)
+
+Vervolgens ziet dat er in de code zo uit. Ik zet ze altijd nog in aparte sections of articles omdat ik de styling nog wil veranderen.
+De styling kan je gewoon in hetzelfde bestand met de `<style>` tag aanpassen. 
+
+Voor de styling heb ik precies mijn voorbeeld in Figma nagebouwd. Ik ben hiervoor **mobile first** begonnen. 
+
+* De font van de titel is Quincy CF
+* De font van de tekst is Montserrat
+* Er zijn ook custom properties voor de kleuren, maar deze zijn vastgelegd in `app.html`
+
+![bwslast-9](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/1fdc0b77-450b-4a99-9cf3-29d7af7ac6fd)
+
+Op deze manier gebruik ik Prismic Slices om de website op te bouwen. Deze stappen blijf ik elke keer gebruiken.
