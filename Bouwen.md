@@ -4,8 +4,8 @@ Hier documenteer ik de belangrijkste delen van mijn bouwfase💗
 
 **Inhoud:**
 
-* [💗 Sidebar Navigation: Issue & Oplossing](https://github.com/moonlightlizaa/i-love-web-app/wiki/Bouwen#sidebar-navigation-issue--oplossing)
-* Prismic: Slicemachine
+* [💗 - Sidebar Navigation: Issue & Oplossing](https://github.com/moonlightlizaa/i-love-web-app/wiki/Bouwen#sidebar-navigation-issue--oplossing)
+* [💗 - Prismic: Slicemachine](https://github.com/moonlightlizaa/i-love-web-app/wiki/Bouwen#prismic-slicemachine)
 
 ***
 
