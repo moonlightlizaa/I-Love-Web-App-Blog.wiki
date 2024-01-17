@@ -74,13 +74,21 @@ In de `localhost:9999` kan je Slicemachine opstarten. Hierin kan je page types, 
 
 Hiervoor heb ik aan mijn slice de volgende fields toegevoegd:
 
-* Key Text: voor de titel
-* Rich Text: voor de tekst
-* Key Text: voor de button tekst
-* Link: voor de link naar de andere pagina
+* Key Text: voor de titel (titel)
+* Rich Text: voor de tekst (tekst)
+* Key Text: voor de button tekst (label)
+* Link: voor de link naar de andere pagina (link)
 
 Hieronder heb ik nog een screenshot om het duidelijker te maken. Ook heb ik een screenshot toegevoegd, zodat je later nog kan zien hoe de slice eruit ziet. 
 
 ![bwslast-5](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/c886826e-b9db-4ed2-bc87-c545d046b015)
 
+### Content toevoegen in Prismic
+
+Vervolgens is het tijd om de slice die we net hebben gemaakt te vullen met content. In Prismic heb ik de homepage al staan dus die kan ik gewoon selecteren om aan te passen. Je kan een slice toevoegen. Ik heb de CtaSlice toegevoegd aan de home page. Het fijne van werken met slices is dat je de volgorde kan aanpassen door de slice op een andere plaats te slepen. 
+
+Hieronder heb ik een screenshot waarin je kan zien hoe ik mijn content heb ingevuld. Je kan via de link field heel makkelijk naar een andere Prismic pagina linken. Dat vind ik heel fijn, want dan werkt het gelijk. 
+
+![bwslast-6](https://github.com/moonlightlizaa/i-love-web-app/assets/106411511/719c4e74-b995-4cee-858b-45f40538fb88)
+***Er is nu ook een live preview beschikbaar als je content aanpast via Prismic maar ik weet nog niet precies hoe het werkt.**
 
