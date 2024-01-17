@@ -5,7 +5,7 @@ Hier documenteer ik de belangrijkste delen van mijn bouwfase💗
 **Inhoud:**
 
 * [💗 Sidebar Navigation: Issue & Oplossing](https://github.com/moonlightlizaa/i-love-web-app/wiki/Bouwen#sidebar-navigation-issue--oplossing)
-
+* Prismic: Slicemachine
 
 ***
 
@@ -57,3 +57,8 @@ Dus dan ga ik naar mijn _last resort_ ChatGPT. Dit gaat ook niet altijd direct i
 ### Evaluatie
 
 Voor nu ben ik blij dat het uiteindelijk wel gelukt is. Misschien ga ik in de toekomst nog meer leren of jQuery zelf, omdat ik nu nogsteeds niet heel veel erover weet (behalve dat het een JavaScript Library is.) Waarschijnlijk kon het ook op een andere (en zelfs betere) manier. Maar voor nu is dit goed.
+
+## Prismic: Slicemachine
+
+Ik gebruik voor mijn website als headless CMS Prismic. Ik vind dit een makkelijke CMS om te gebruiken en heb een goede developer experience hiermee. Prismic werkt met Slices die je in Slicemachine kan opbouwen. Hieronder leg ik uit wat ik heb gedaan om mijn content voor de homepage in Prismic te maken als een slice. 
+
